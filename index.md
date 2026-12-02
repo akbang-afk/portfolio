@@ -27,7 +27,7 @@ I enjoy building applications that solve real-world problems.
 
 ## My University
 
-![UC San Diego](https://upload.wikimedia.org/wikipedia/commons/a/a4/Geisel_Library%2C_UCSD.jpg)
+![UC San Diego](./ucsd.jpg)
 
 [UC San Diego Website](https://www.ucsd.edu/)
 
